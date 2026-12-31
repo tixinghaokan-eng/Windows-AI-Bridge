@@ -1,0 +1,8 @@
+{
+  "target": "notepad.exe",
+  "steps": [
+    {"op": "move", "x": 500, "y": 500},
+    {"op": "wait", "ms": 600},
+    {"op": "move", "x": 350, "y": 400}
+  ]
+}
